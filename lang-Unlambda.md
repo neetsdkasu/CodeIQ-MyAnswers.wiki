@@ -2,6 +2,7 @@ Unlambda
 ========
 * [[IDEONEでは標準入力を取得できない！？|lang Unlambda#ideoneでは標準入力を取得できない]]
 * [[f(x)を2回実行してxを返す|lang Unlambda#fxを2回実行してxを返す]]
+* [[f(x)を3回実行してxを返す|lang Unlambda#fxを3回実行してxを返す]]
 * [[f(x)を4回実行してxを返す|lang Unlambda#fxを4回実行してxを返す]]
 
 -----------------------------------------
