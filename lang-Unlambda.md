@@ -7,7 +7,7 @@ Unlambda
 ##IDEONEでは標準入力を取得できない！？  
 どうもソースコード自体が標準入力から入力されている感じ？  
   
-input(stdin)に文字を書き込んだ場合(読み取られず表示できない)  
+input(stdin)に文字を書き込んだ場合(読み取られず、当然ながら表示できない)  
 http://ideone.com/bOwDza  
 ソースコードに続けて文字を書き込んだ場合(読み取り表示される)  
 http://ideone.com/awlrhx  
