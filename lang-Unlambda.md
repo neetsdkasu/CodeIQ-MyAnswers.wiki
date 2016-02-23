@@ -20,3 +20,12 @@ http://ideone.com/awlrhx
 # k( x )( k( f( x ) )( f( x ) ) )
 ``k.x``k`.f.x`.f.x   
 ```
+
+-----------------------------------------
+##f(x)を4回実行してxを返す
+実行結果: http://ideone.com/AcushG  
+```Unlambda
+# 直接的にやる場合(fを4つ、xを5つ記述する必要がある)
+# k( x )( k( k( f( x ) )( f( x ) ) )( k( f( x ) )( f( x ) ) ) )
+``k.x``k``k`.f.x`.f.x``k`.f.x`.f.x 
+```
