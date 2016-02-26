@@ -3,6 +3,7 @@ Unlambda
 * [[IDEONEでは標準入力を取得できない！？|lang Unlambda#ideoneでは標準入力を取得できない]]
 * [[fを保持し引数xを受け取るとf(x)を実行して結果を返す関数|lang Unlambda#fを保持し引数xを受け取るとfxを実行して結果を返す関数]]
 * [[fを保持し引数xを受け取るとf(x)を実行してxを返す関数|lang Unlambda#fを保持し引数xを受け取るとfxを実行してxを返す関数]]
+* [[fを保持し引数xを受け取るとf(x)を実行してyを返す関数|lang Unlambda#fを保持し引数xを受け取るとfxを実行してyを返す関数]]
 * [[f(x)を2回実行してxを返す|lang Unlambda#fxを2回実行してxを返す]]
 * [[f(x)を3回実行してxを返す|lang Unlambda#fxを3回実行してxを返す]]
 * [[f(x)を4回実行してxを返す|lang Unlambda#fxを4回実行してxを返す]]
@@ -28,12 +29,22 @@ http://ideone.com/5BUsys
 
 -----------------------------------------
 ##fを保持し引数xを受け取るとf(x)を実行してxを返す関数
-http://ideone.com/Czauyz
+http://ideone.com/Czauyz  
 ```Unlambda
 # fを保持し引数xを受け取るとf(x)を実行してxを返す関数
 # s( k )( f )
 
 	``skf
+```
+
+-----------------------------------------
+##fを保持し引数xを受け取るとf(x)を実行してyを返す関数
+http://ideone.com/D8YMBO  
+```Unlambda
+# fを保持し引数xを受け取るとf(x)を実行してyを返す関数
+# s( k( k( y ) ) )( f )
+
+	``s`k`kyf
 ```
 
 -----------------------------------------
