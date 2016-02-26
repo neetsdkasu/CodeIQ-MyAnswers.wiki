@@ -7,9 +7,9 @@ Octave
 
 ----------------------------------------
 ##IDEONEで標準入力を取得する方法
-http://ideone.com/JGpyqE  
+http://ideone.com/eU8hsU  
 ```Octave
-s = fileread(strcat("/proc/", num2str(getppid()), "/fd/0"))
+s = fileread(num2str(getppid(), "/proc/%d/fd/0"))
 ```
 IDEONEではコードをOctaveの標準入力として実行しているため  
 標準入力欄に入力した文字列はOctaveを呼び出す親プロセスの標準入力となり、子プロセスであるOctaveからでは取得できない  
