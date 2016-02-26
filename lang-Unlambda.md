@@ -7,6 +7,7 @@ Unlambda
 * [[fを保持し引数xを受け取るとf(x)を実行して結果を返す関数|lang Unlambda#fを保持し引数xを受け取るとfxを実行して結果を返す関数]]
 * [[fを保持し引数xを受け取るとf(x)を実行してxを返す関数|lang Unlambda#fを保持し引数xを受け取るとfxを実行してxを返す関数]]
 * [[fを保持し引数xを受け取るとf(x)を実行してyを返す関数|lang Unlambda#fを保持し引数xを受け取るとfxを実行してyを返す関数]]
+* [[fを保持し引数xを受け取るとf(x)を実行してfを返す関数|lang Unlambda#fを保持し引数xを受け取るとfxを実行してfを返す関数]]
 * [[xを保持し引数fを受け取るとf(x)を実行して結果を返す関数|lang Unlambda#xを保持し引数fを受け取るとfxを実行して結果を返す関数]]
 * [[xを保持し引数fを受け取るとf(x)を実行してyを返す関数|lang Unlambda#xを保持し引数fを受け取るとfxを実行してyを返す関数]]
 * [[fとxを保持し引数yを受け取るとf(y)(x)を実行して結果を返す関数|lang Unlambda#fとxを保持し引数yを受け取るとfyxを実行して結果を返す関数]]
@@ -54,6 +55,17 @@ http://ideone.com/D8YMBO
 ```
 
 -----------------------------------------
+##fを保持し引数xを受け取るとf(x)を実行してfを返す関数
+ダメぽ  
+http://ideone.com/xgz7kQ  
+```Unlambda
+# fを保持し引数xを受け取るとf(x)を実行してfを返す関数
+# s( k( k( f ) ) )( f )
+
+	``s`k`kff
+```
+
+-----------------------------------------
 ##xを保持し引数fを受け取るとf(x)を実行して結果を返す関数
 http://ideone.com/eVH84A  
 ```Unlambda
@@ -85,7 +97,8 @@ http://ideone.com/IJWqYj
 
 -----------------------------------------
 ##f(x)を2回実行してxを返す
-実行結果: http://ideone.com/umGJUG  
+ダメぽ  
+http://ideone.com/umGJUG  
 ```Unlambda
 # 直接的にやる場合(fを2つ、xを3つ記述する必要がある)
 # k( x )( k( f( x ) )( f( x ) ) )
@@ -94,7 +107,8 @@ http://ideone.com/IJWqYj
 
 -----------------------------------------
 ##f(x)を3回実行してxを返す
-実行結果: http://ideone.com/4Ts2uD  
+ダメぽ  
+http://ideone.com/4Ts2uD  
 ```Unlambda
 # 直接的にやる場合(fを3つ、xを4つ記述する必要がある)
 # k( x )( k( k( f( x ) )( f( x ) ) )( f( x ) ) )
@@ -103,7 +117,8 @@ http://ideone.com/IJWqYj
 
 -----------------------------------------
 ##f(x)を4回実行してxを返す
-実行結果: http://ideone.com/AcushG  
+ダメぽ   
+http://ideone.com/AcushG  
 ```Unlambda
 # 直接的にやる場合(fを4つ、xを5つ記述する必要がある)
 # k( x )( k( k( f( x ) )( f( x ) ) )( k( f( x ) )( f( x ) ) ) )
