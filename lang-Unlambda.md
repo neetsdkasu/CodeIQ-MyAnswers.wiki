@@ -1,6 +1,7 @@
 Unlambda
 ========
 * [[IDEONEでは標準入力を取得できない！？|lang Unlambda#ideoneでは標準入力を取得できない]]
+* [[fを保持し引数xを受け取るとf(x)を実行して結果を返す|lang Unlambda#fを保持し引数xを受け取るとfxを実行して結果を返す]]
 * [[f(x)を2回実行してxを返す|lang Unlambda#fxを2回実行してxを返す]]
 * [[f(x)を3回実行してxを返す|lang Unlambda#fxを3回実行してxを返す]]
 * [[f(x)を4回実行してxを返す|lang Unlambda#fxを4回実行してxを返す]]
@@ -13,6 +14,16 @@ input(stdin)に文字を書き込んだ場合(読み取られず、当然なが�
 http://ideone.com/bOwDza  
 ソースコードに続けて文字を書き込んだ場合(読み取り表示される)  
 http://ideone.com/awlrhx  
+
+-----------------------------------------
+##fを保持し引数xを受け取るとf(x)を実行して結果を返す
+http://ideone.com/5BUsys  
+```Unlambda
+# fを保持し引数xを受け取るとf(x)を実行して結果を返す
+# s( k( f ) )( i )
+
+	``s`kfi
+```
 
 -----------------------------------------
 ##f(x)を2回実行してxを返す
