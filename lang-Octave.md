@@ -7,7 +7,7 @@ Octave
 
 ----------------------------------------
 ##IDEONEで標準入力を取得する方法
-http://ideone.com/HAUTiE  
+http://ideone.com/F60S4A  
 ```Octave
 s = fileread(num2str(getppid(), "/proc/%d/fd/0"))
 ```
