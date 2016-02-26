@@ -32,7 +32,7 @@ http://ideone.com/Czauyz
 ```Unlambda
 # fを保持し引数xを受け取るとf(x)を実行してxを返す関数
 # s( k )( f )
-#
+
 	``skf
 ```
 
