@@ -66,13 +66,12 @@ http://ideone.com/D8YMBO
 
 -----------------------------------------
 ##fを保持し引数xを受け取るとf(x)を実行してfを返す関数
-ダメぽ  
-http://ideone.com/xgz7kQ  
+http://ideone.com/JfbYrR  
 ```Unlambda
 # fを保持し引数xを受け取るとf(x)を実行してfを返す関数
-# s( k( k( f ) ) )( f )
+# s( s( k( s ) )( s( k( k ) )( k ) ) )( i )( f )
 
-	``s`k`kff
+	```s``s`ks``s`kkkif
 ```
 
 -----------------------------------------
