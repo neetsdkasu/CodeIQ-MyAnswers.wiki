@@ -34,7 +34,7 @@ http://ideone.com/5BUsys
 
 	``s`kfi
 
-# iでもいいやん
+# これiでいいやん
 # i( f )
 
 	`if
