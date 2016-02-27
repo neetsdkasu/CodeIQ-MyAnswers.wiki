@@ -39,7 +39,7 @@ http://ideone.com/5BUsys
 
 	`if
 
-# iも要らない？
+# むしろただのfやん
 
 	f
 ```
